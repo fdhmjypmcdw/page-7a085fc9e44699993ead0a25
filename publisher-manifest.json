@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "063636a4b88dfd2643c587d9",
+  "owner": "fdhmjypmcdw",
+  "repo": "page-7a085fc9e44699993ead0a25",
+  "title": "clash verge官网",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7a085fc9e44699993ead0a25",
+      "a": "Miru",
+      "b": "clash verge官网",
+      "entity": "Miru",
+      "brand": "clash verge官网",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a0dca0a46c3dbf7af4db536041051ac2a4d939a2ce0869a4474c74c1eefb5a4f",
+      "content": {
+        "primary_entity": "Miru",
+        "keyword1": "Miru",
+        "keyword2": "clash verge官网",
+        "content": {
+          "AI_DESCRIPTION": "，是一款面向跨境学习与远程办公场景设计的网络加速工具，核心价值在于提供稳定节点与灵活的设备配额。基础版每月 15 元含 100GB 流量，旗舰版每月 35 元含 300GB 流量并带 IPLC 专线游戏优化，团队版每月 85 元含 1000GB 流量并支持 20 台设备同时在线。按年付可享优惠，基础版年付 150 元、旗舰版年付 350 元、团队版年付 850 元。在 Clash Verge 等客户端中导入订阅后，可依据设备数量与月流量需求选择对应套餐。",
+          "AI_HERO_SUBTITLE": "跨境加速，按需选配",
+          "AI_HERO_INTRO": "Miru 为需要访问境外网络资源的用户提供基础版、旗舰版与团队版三档套餐，分别对应 3 台、5 台与 20 台设备同时在线，月流量从 100GB 到 1000GB 覆盖个人到小团队需求，并支持在 Clash Verge 中导入订阅使用。",
+          "AI_VISUAL_TITLE": "Miru 加速套餐一览",
+          "AI_HIGHLIGHT_1": "基础版月付 15 元含 100GB",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线优化",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURES_INTRO": "从设备数量、月流量与线路类型三个角度对比套餐，即可判断哪一档更适合日常使用。",
+          "AI_FEATURE_TITLE_1": "设备配额",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台同时在线，先数清常用手机与电脑的数量再决定。",
+          "AI_FEATURE_TITLE_2": "流量与周期",
+          "AI_FEATURE_TEXT_2": "100GB 适合轻度浏览，300GB 满足日常视频，1000GB 应对多设备并发，按年付更划算。",
+          "AI_FEATURE_TITLE_3": "线路能力",
+          "AI_FEATURE_TEXT_3": "旗舰版提供 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版可定制企业路由。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "不同系统适配不同客户端，按设备选择并参照客户端文档完成订阅导入。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "三档套餐在设备数、月流量与线路能力上依次递进，用对比表确认价格与配额后即可下单。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "先确定套餐，再确认设备适配，最后按客户端文档配置订阅。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TEXT_1": "根据同时在线的设备数与每月流量需求，在基础版、旗舰版与团队版之间选择一档并完成订阅。",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TEXT_2": "对照设备系统确认可用客户端，如 Windows 或 macOS 上使用 Clash Verge，再下载对应安装包。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "在客户端中新建订阅并粘贴购买后获得的配置链接，更新节点后即可开始连接。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "从合适套餐开始",
+          "AI_CLOSING_TEXT": "比较三档套餐的设备配额与流量后，挑选一档导入客户端即可使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "Miru 支持哪些设备？",
+          "AI_FAQ_ANSWER_1": "Miru 提供手机、电脑和路由器等多个平台的客户端，具体可用版本以客户端下载页说明为准，安装后通过订阅链接导入配置。",
+          "AI_FAQ_QUESTION_2": "套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_2": "套餐按订阅周期计费，如需更高流量或更多设备数，可在当前周期结束后选择更高档位，具体操作参考账户管理说明。",
+          "AI_FAQ_QUESTION_3": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付一次性支付全年费用，月均成本低于按月订阅。基础版年付 150 元，旗舰版 350 元，团队版 850 元。",
+          "AI_FAQ_QUESTION_4": "连接设备数怎么计算？",
+          "AI_FAQ_ANSWER_4": "同时在线设备数按套餐档位限制，基础版 3 台、旗舰版 5 台、团队版 20 台，同一时间超出数量可能无法连接。",
+          "AI_FAQ_QUESTION_5": "订阅链接如何导入客户端？",
+          "AI_FAQ_ANSWER_5": "复制订阅链接后，在客户端的订阅管理或配置导入选项中粘贴，更新节点列表即可使用，具体路径参考该客户端的帮助文档。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "8f875b0379cc62fd2fd35e1f2b19400a82495fa5548a938a54b926fb140b06a4",
+    "sitemap.xml": "400eafd9d59062b1683678a89d8fc96c5cecdcfac837f5efeab9a639e73c67e0",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "d20337054775932acbf27dfbfa3128012172a0a98cb9f24b880c16231d282e01"
+}
